@@ -41,7 +41,7 @@ pipeline {
         stage('Run App') {
             steps {
                 sh 'docker rm -f student1-app || true'
-                sh 'docker run -d --name student1-app -p 3001:3000 student1-demo:latest'
+                sh 'docker run -d --name student1-app -p 3003:3000 student1-demo:latest'
             }
         }
 
